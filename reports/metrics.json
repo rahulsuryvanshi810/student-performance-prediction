@@ -1,0 +1,38 @@
+{
+  "best_model": "Ridge Regression",
+  "cv_results": {
+    "Ridge Regression": {
+      "MAE": 4.192,
+      "RMSE": 5.297,
+      "R2": 0.803
+    },
+    "Linear Regression": {
+      "MAE": 4.192,
+      "RMSE": 5.298,
+      "R2": 0.803
+    },
+    "Gradient Boosting": {
+      "MAE": 4.62,
+      "RMSE": 5.849,
+      "R2": 0.762
+    },
+    "Random Forest": {
+      "MAE": 4.845,
+      "RMSE": 6.218,
+      "R2": 0.731
+    },
+    "Decision Tree": {
+      "MAE": 6.1,
+      "RMSE": 7.93,
+      "R2": 0.563
+    }
+  },
+  "test": {
+    "MAE": 4.526,
+    "RMSE": 5.787,
+    "R2": 0.744,
+    "within_5_marks": 0.635,
+    "pass_fail_accuracy": 0.9,
+    "fail_recall": 0.667
+  }
+}
